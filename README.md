@@ -4,6 +4,9 @@
 
 # 📜 Abdülkadir Geylani (k.s) Araştırma ve Biyografi Arşivi
 
+> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
+> — **Bediüzzaman Said Nursî**
+
 > *"İlim, ezber edilen şey değil, ezber edilen şeyden sağlanan faydadır. Kalbini dünyaya, sırrını ahirete, ruhunu ise Hakk'a teslim et."*
 > — **Abdülkadir Geylani (Gavsu'l-A'zam)**
 
